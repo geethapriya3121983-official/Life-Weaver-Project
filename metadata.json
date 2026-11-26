@@ -1,0 +1,8 @@
+{
+  "name": "Life Weaver",
+  "description": "AI-powered screenshot intelligence workspace that understands captures, extracts key details, suggests smart storage, and answers questions with Gemini vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
